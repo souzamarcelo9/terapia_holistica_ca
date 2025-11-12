@@ -3,9 +3,10 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Cátia Alves Terapia Holística | Bem-Estar da Mente, Corpo e Espírito</title>
+    <title>Cátia Alves | Terapeuta Integrativa com ênfase em Radiestesia</title>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap" rel="stylesheet">
     <style>
         :root {
             --primary: #6da9b5;
@@ -14,6 +15,7 @@
             --dark: #2c4a52;
             --light: #f0f7fa;
             --text: #333333;
+            --cor-secundaria: #F5B92D;
             --transition: all 0.4s ease;
         }
 
@@ -45,6 +47,8 @@
         h1 {
             font-size: 3.5rem;
             line-height: 1.2;
+            font-style: italic;
+            font-family: 'Great Vibes', cursive; /* Aplica a nova fonte */
         }
 
         h2 {
@@ -430,6 +434,16 @@
             transform: translateX(0);
         }
 
+        .tagline-sobre.font-estilosa {
+            font-family: 'Great Vibes', cursive; /* Aplica a nova fonte */
+            font-size: 2.2em; /* Aumenta o tamanho para destaque */
+            font-weight: normal; /* Fontes script geralmente não usam bold */
+            color: var(--cor-secundaria); /* Mantém o amarelo ouro */
+            margin-bottom: 25px;
+            line-height: 1.2;
+            text-shadow: 1px 1px 2px rgba(0,0,0,0.1);
+        }
+
         /* Services Section */
         .services-grid {
             display: grid;
@@ -756,6 +770,568 @@
             font-size: 0.9rem;
             color: #aaa;
         }
+
+        /* Service Format Section */
+        .service-format {
+            background: linear-gradient(135deg, var(--light) 0%, var(--secondary) 100%);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .service-format::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-image: url('https://images.unsplash.com/photo-1552664730-d307ca884978?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80');
+            background-size: cover;
+            background-position: center;
+            opacity: 0.05;
+            z-index: 0;
+        }
+
+        .format-content {
+            display: flex;
+            align-items: center;
+            gap: 50px;
+            position: relative;
+            z-index: 1;
+        }
+
+        .format-text {
+            flex: 1;
+        }
+
+        .format-image {
+            flex: 1;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+            transform: translateX(50px);
+            opacity: 0;
+            transition: all 0.8s ease;
+        }
+
+        .format-image.animate {
+            transform: translateX(0);
+            opacity: 1;
+        }
+
+        .format-image img {
+            width: 100%;
+            height: auto;
+            display: block;
+            transition: var(--transition);
+            /* Heartbeat pulse animation */
+            animation: heartbeat-pulse 3s ease-in-out infinite;
+        }
+
+        .format-image:hover img {
+            transform: scale(1.05);
+            /* Stop the pulse animation on hover for a cleaner effect */
+            animation: none;
+        }
+
+        /* Heartbeat pulse animation */
+        @keyframes heartbeat-pulse {
+            0% {
+                transform: scale(1);
+            }
+            15% {
+                transform: scale(1.03);
+            }
+            30% {
+                transform: scale(1);
+            }
+            45% {
+                transform: scale(1.03);
+            }
+            60% {
+                transform: scale(1);
+            }
+            100% {
+                transform: scale(1);
+            }
+        }
+
+        .format-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-top: 40px;
+        }
+
+        .format-card {
+            background: rgba(255, 255, 255, 0.85);
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+            transition: var(--transition);
+            border-top: 4px solid var(--primary);
+            backdrop-filter: blur(5px);
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.8s ease;
+            display: flex;
+            flex-direction: column;
+            height: 100%;
+        }
+
+        .format-card.animate {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .format-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 10px 25px rgba(109, 169, 181, 0.15);
+            background: rgba(255, 255, 255, 0.95);
+        }
+
+        .format-icon {
+            font-size: 2.5rem;
+            color: var(--primary);
+            margin-bottom: 20px;
+        }
+
+        .format-card h3 {
+            margin-bottom: 15px;
+            color: var(--dark);
+        }
+
+        .format-card p {
+            color: var(--text);
+            line-height: 1.6;
+            flex-grow: 1;
+        }
+
+        .format-features {
+            margin-top: 20px;
+            list-style: none;
+        }
+
+        .format-features li {
+            margin-bottom: 10px;
+            padding-left: 25px;
+            position: relative;
+        }
+
+        .format-features li:before {
+            content: '✓';
+            position: absolute;
+            left: 0;
+            color: var(--primary);
+            font-weight: bold;
+        }
+
+        /* Text animations */
+        .fade-in-left {
+            opacity: 0;
+            transform: translateX(-50px);
+            transition: all 0.8s ease;
+        }
+
+        .fade-in-left.animate {
+            opacity: 1;
+            transform: translateX(0);
+        }
+
+        .fade-in-right {
+            opacity: 0;
+            transform: translateX(50px);
+            transition: all 0.8s ease;
+        }
+
+        .fade-in-right.animate {
+            opacity: 1;
+            transform: translateX(0);
+        }
+
+        .fade-in-up {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.8s ease;
+        }
+
+        .fade-in-up.animate {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .stagger-delay-1 { transition-delay: 0.1s; }
+        .stagger-delay-2 { transition-delay: 0.2s; }
+        .stagger-delay-3 { transition-delay: 0.3s; }
+        .stagger-delay-4 { transition-delay: 0.4s; }
+        .stagger-delay-5 { transition-delay: 0.5s; }
+
+        /* Responsive Design */
+        @media (max-width: 992px) {
+            .format-content {
+                flex-direction: column;
+            }
+
+            .format-image {
+                order: -1;
+                transform: translateY(50px);
+            }
+
+            .format-image.animate {
+                transform: translateY(0);
+            }
+        }
+
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 2.8rem;
+            }
+
+            h2 {
+                font-size: 2.2rem;
+            }
+
+            .format-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        @media (max-width: 576px) {
+            h1 {
+                font-size: 2.2rem;
+            }
+
+            h2 {
+                font-size: 1.8rem;
+            }
+
+            section {
+                padding: 60px 0;
+            }
+        }
+
+        /* Target Audience Section */
+        .target-audience {
+            background: linear-gradient(135deg, var(--light) 0%, var(--secondary) 100%);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .target-audience::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-image: url('https://images.unsplash.com/photo-1552664730-d307ca884978?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80');
+            background-size: cover;
+            background-position: center;
+            opacity: 0.08;
+            z-index: 0;
+        }
+
+        .target-content {
+            display: flex;
+            align-items: center;
+            gap: 50px;
+            position: relative;
+            z-index: 1;
+        }
+
+        .target-text {
+            flex: 1;
+        }
+
+        .target-image {
+            flex: 1;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+            transform: translateX(50px);
+            opacity: 0;
+            transition: all 0.8s ease;
+        }
+
+        .target-image.animate {
+            transform: translateX(0);
+            opacity: 1;
+        }
+
+        .target-image img {
+            width: 100%;
+            height: auto;
+            display: block;
+            transition: var(--transition);
+        }
+
+        .target-image:hover img {
+            transform: scale(1.05);
+        }
+
+        .audience-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+            margin-top: 40px;
+        }
+
+        .audience-card {
+            background: rgba(255, 255, 255, 0.85);
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+            text-align: center;
+            transition: var(--transition);
+            border-top: 4px solid var(--primary);
+            backdrop-filter: blur(5px);
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.8s ease;
+        }
+
+        .audience-card.animate {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .audience-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 10px 25px rgba(109, 169, 181, 0.15);
+            background: rgba(255, 255, 255, 0.95);
+        }
+
+        .audience-icon {
+            font-size: 2.5rem;
+            color: var(--primary);
+            margin-bottom: 20px;
+        }
+
+        .audience-card h3 {
+            margin-bottom: 15px;
+            color: var(--dark);
+        }
+
+        .audience-card p {
+            color: var(--text);
+            line-height: 1.6;
+        }
+
+        /* Text animations */
+        .fade-in-left {
+            opacity: 0;
+            transform: translateX(-50px);
+            transition: all 0.8s ease;
+        }
+
+        .fade-in-left.animate {
+            opacity: 1;
+            transform: translateX(0);
+        }
+
+        .fade-in-right {
+            opacity: 0;
+            transform: translateX(50px);
+            transition: all 0.8s ease;
+        }
+
+        .fade-in-right.animate {
+            opacity: 1;
+            transform: translateX(0);
+        }
+
+        .fade-in-up {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.8s ease;
+        }
+
+        .fade-in-up.animate {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .stagger-delay-1 { transition-delay: 0.1s; }
+        .stagger-delay-2 { transition-delay: 0.2s; }
+        .stagger-delay-3 { transition-delay: 0.3s; }
+        .stagger-delay-4 { transition-delay: 0.4s; }
+        .stagger-delay-5 { transition-delay: 0.5s; }
+
+        /* Responsive Design */
+        @media (max-width: 992px) {
+            .target-content {
+                flex-direction: column;
+            }
+
+            .target-image {
+                order: -1;
+                transform: translateY(50px);
+            }
+
+            .target-image.animate {
+                transform: translateY(0);
+            }
+        }
+
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 2.8rem;
+            }
+
+            h2 {
+                font-size: 2.2rem;
+            }
+        }
+
+        @media (max-width: 576px) {
+            h1 {
+                font-size: 2.2rem;
+            }
+
+            h2 {
+                font-size: 1.8rem;
+            }
+
+            section {
+                padding: 60px 0;
+            }
+        }
+
+        /* Radiestesia Empresarial Section */
+        .radiestesia-empresarial {
+            position: relative;
+            background: linear-gradient(135deg, rgba(240, 247, 250, 0.9) 0%, rgba(197, 225, 230, 0.8) 100%);
+            overflow: hidden;
+        }
+
+        .radiestesia-empresarial::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-image: url('https://images.unsplash.com/photo-1552664730-d307ca884978?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            opacity: 0.15;
+            z-index: 0;
+        }
+
+        .radiestesia-content {
+            display: flex;
+            align-items: center;
+            gap: 50px;
+            position: relative;
+            z-index: 1;
+        }
+
+        .radiestesia-text {
+            flex: 1;
+        }
+
+        .radiestesia-image {
+            flex: 1;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+            transform: translateX(50px);
+            opacity: 0;
+            transition: all 0.8s ease;
+        }
+
+        .radiestesia-image.animate {
+            transform: translateX(0);
+            opacity: 1;
+        }
+
+        .radiestesia-image img {
+            width: 100%;
+            height: auto;
+            display: block;
+            transition: var(--transition);
+        }
+
+        .radiestesia-image:hover img {
+            transform: scale(1.05);
+        }
+
+        /* Text animations */
+        .fade-in-left {
+            opacity: 0;
+            transform: translateX(-50px);
+            transition: all 0.8s ease;
+        }
+
+        .fade-in-left.animate {
+            opacity: 1;
+            transform: translateX(0);
+        }
+
+        .fade-in-right {
+            opacity: 0;
+            transform: translateX(50px);
+            transition: all 0.8s ease;
+        }
+
+        .fade-in-right.animate {
+            opacity: 1;
+            transform: translateX(0);
+        }
+
+        .fade-in-up {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.8s ease;
+        }
+
+        .fade-in-up.animate {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .stagger-delay-1 { transition-delay: 0.1s; }
+        .stagger-delay-2 { transition-delay: 0.2s; }
+        .stagger-delay-3 { transition-delay: 0.3s; }
+        .stagger-delay-4 { transition-delay: 0.4s; }
+        .stagger-delay-5 { transition-delay: 0.5s; }
+
+        .benefits-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 25px;
+            margin-top: 40px;
+        }
+
+        .benefit-item {
+            background: rgba(255, 255, 255, 0.85);
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+            text-align: center;
+            transition: var(--transition);
+            border-top: 4px solid var(--primary);
+            backdrop-filter: blur(5px);
+        }
+
+        .benefit-item:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(109, 169, 181, 0.15);
+            background: rgba(255, 255, 255, 0.95);
+        }
+
+        .benefit-icon {
+            font-size: 2.2rem;
+            color: var(--primary);
+            margin-bottom: 15px;
+        }
+
+        .benefit-item h4 {
+            margin-bottom: 10px;
+            color: var(--dark);
+        }
+
         /* Foto da terapeuta na home */
         .hero-photo {
             position: absolute;
@@ -909,7 +1485,7 @@
                 <ul class="nav-links">
                     <li><a href="#home">Início</a></li>
                     <li><a href="#about">Sobre</a></li>
-                    <li><a href="#services">Especialidades</a></li>
+                    <!--<li><a href="#services">Especialidades</a></li>-->
                     <li><a href="#how-it-works">Como Funciona</a></li>
                     <li><a href="#testimonials">Depoimentos</a></li>
                     <li><a href="#contact">Contato</a></li>
@@ -930,8 +1506,8 @@
                 <div class="hero-photo">
                     <img src="catia3.jpeg" alt="Cátia Alves - Terapeuta Holística">
                 </div>
-                <h1>Encontre Sua Paz Interior e Equilíbrio</h1>
-                <p>Abordagens de terapia holística que nutrem sua mente, corpo e espírito para um bem-estar completo e harmonia.</p>
+                <h1>Olá sou Cátia Alves, seja bem vindo(a)!</h1>
+                <p class="tagline-sobre font-estilosa"> Bióloga, terapeuta integrativa com ênfase em Radiestesia empresarial.</p>
                 <a href="#contact" class="btn">Agendar uma Sessão</a>
             </div>
         </div>
@@ -940,15 +1516,16 @@
     <!-- About Section -->
     <section id="about" class="about">
         <div class="container">
-            <h2>Sobre Mim</h2>
+            <h2>Quem sou eu - Por Cátia Alves</h2>
             <div class="about-content">
                 <div class="about-img">
-                    <img src="catia1.jpeg?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80" alt="Terapeuta">
+                    <img src="catia_perfil.jpeg"?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80" alt="Terapeuta">
                 </div>
                 <div class="about-text">
                     <h3>Olá, eu sou Cátia Alves</h3>
-                    <p>Dra Cátia Alves, Bióloga, especialista em Terapia Holística, com profundo conhecimento nas áreas de radiestesia.</p>
-                    <p>Sou uma terapeuta holística dedicada a ajudar pessoas a alcançar um estado de equilíbrio e bem-estar integral.</p>
+                    <p>Sou Bióloga , terapeuta integrativa atuando como assessora especializada em Radiestesia Empresarial , uma metodologia que utiliza técnicas de análise energética para identificar desequilíbrios sutis em ambientes corporativos, equipes e processos, contribuindo para a melhoria do desempenho organizacional e do clima interno.</p>
+                    <p>Com formação em terapias integrativas e experiência em ambientes empresariais, aplico ferramentas de medição radiestésica para diagnosticar pontos de estagnação energética e propor ajustes que favoreçam produtividade, foco e resultados.</p>
+
                     <p>Com uma abordagem que combina técnicas tradicionais e complementares, busco promover a saúde e a harmonia em todos os níveis: físico, emocional, mental e espiritual.</p>
                     <p>Minha missão é criar um espaço seguro e acolhedor onde você possa explorar seu mundo interior, liberar o que não serve mais e se reconectar com seu eu autêntico.</p>
                     <a href="#contact" class="btn">Entre em Contato</a>
@@ -957,7 +1534,147 @@
         </div>
     </section>
 
-    <!-- Services Section -->
+    <!-- Radiestesia Empresarial Section -->
+    <section id="radiestesia-empresarial" class="radiestesia-empresarial">
+        <div class="container">
+            <h2 class="fade-in-up">O que é Radiestesia Empresarial</h2>
+            <div class="radiestesia-content">
+                <div class="radiestesia-text">
+                    <p class="fade-in-left stagger-delay-1">A <strong>Radiestesia Empresarial</strong> é uma ferramenta de análise e harmonização ambiental que detecta interferências não perceptíveis a olho nu, mas que influenciam diretamente o desempenho humano e operacional.</p>
+                    <p class="fade-in-left stagger-delay-2">Seu objetivo é restabelecer o equilíbrio do ambiente corporativo, favorecendo:</p>
+
+                    <div class="benefits-grid">
+                        <div class="benefit-item fade-in-up stagger-delay-1">
+                            <div class="benefit-icon">
+                                <i class="fas fa-brain"></i>
+                            </div>
+                            <h4>Maior Clareza</h4>
+                            <p>Na tomada de decisões estratégicas</p>
+                        </div>
+
+                        <div class="benefit-item fade-in-up stagger-delay-2">
+                            <div class="benefit-icon">
+                                <i class="fas fa-handshake"></i>
+                            </div>
+                            <h4>Redução de Conflitos</h4>
+                            <p>E dispersões na equipe</p>
+                        </div>
+
+                        <div class="benefit-item fade-in-up stagger-delay-3">
+                            <div class="benefit-icon">
+                                <i class="fas fa-comments"></i>
+                            </div>
+                            <h4>Melhoria na Comunicação</h4>
+                            <p>E na motivação da equipe</p>
+                        </div>
+
+                        <div class="benefit-item fade-in-up stagger-delay-4">
+                            <div class="benefit-icon">
+                                <i class="fas fa-chart-line"></i>
+                            </div>
+                            <h4>Otimização do Fluxo</h4>
+                            <p>Energético em todas as áreas</p>
+                        </div>
+                    </div>
+
+                    <p class="fade-in-left stagger-delay-5" style="margin-top: 30px;">Através de técnicas especializadas, a Radiestesia Empresarial identifica e corrige desequilíbrios energéticos que podem estar impactando negativamente o ambiente de trabalho, a produtividade e os resultados financeiros da sua empresa.</p>
+
+                    <a href="radiestesia_empresa.html" class="btn fade-in-up stagger-delay-5" style="margin-top: 20px;">Saiba Mais</a>
+                </div>
+
+                <div class="radiestesia-image">
+                    <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80" alt="Radiestesia Empresarial - Ambiente Corporativo">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Results Section-->
+    <section id="services" class="services">
+        <div class="container">
+            <h2>Resultados observados nas empresas</h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-spa"></i>
+                    </div>
+                    <h3>Aumento da produtividade e do engajamento interno</h3>
+                    <h3> Melhoria do ambiente de trabalho e da satisfação da equipe</h3>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-leaf"></i>
+                    </div>
+                    <h3>Redução de conflitos interpessoais</h3>
+                    <h3>Ajuste de compatibilidade entre sócios, líderes e colaboradores através dos testes radiestésicos.</h3>
+                    <h3>Resolução de conflitos sutis e alinhamento de propósitos.</h3>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fa-solid fa-building"></i>
+                    </div>
+                    <h3>Maior fluidez na gestão e nas vendas</h3>
+                    <h3>Sensação de leveza e clareza na rotina corporativa</h3>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Target Audience Section -->
+    <section id="target-audience" class="target-audience">
+        <div class="container">
+            <h2 class="fade-in-up">Público-alvo</h2>
+            <div class="target-content">
+                <div class="target-text">
+                    <p class="fade-in-left stagger-delay-1">Minha assessoria em Radiestesia Empresarial é especialmente desenvolvida para profissionais e organizações que reconhecem a importância do equilíbrio energético para o sucesso corporativo.</p>
+
+                    <div class="audience-grid">
+                        <div class="audience-card fade-in-up stagger-delay-2">
+                            <div class="audience-icon">
+                                <i class="fas fa-user-tie"></i>
+                            </div>
+                            <h3>Empresários e Gestores</h3>
+                            <p>Profissionais que buscam ambientes de trabalho mais equilibrados, harmoniosos e produtivos para suas equipes e organizações.</p>
+                        </div>
+
+                        <div class="audience-card fade-in-up stagger-delay-3">
+                            <div class="audience-icon">
+                                <i class="fas fa-building"></i>
+                            </div>
+                            <h3>Espaços Corporativos</h3>
+                            <p>Escritórios, clínicas, lojas e espaços corporativos que desejam alinhar energia e desempenho para obter melhores resultados.</p>
+                        </div>
+
+                        <div class="audience-card fade-in-up stagger-delay-4">
+                            <div class="audience-icon">
+                                <i class="fas fa-users"></i>
+                            </div>
+                            <h3>Equipes e Departamentos</h3>
+                            <p>Grupos que buscam melhorar a comunicação, reduzir conflitos e aumentar a sinergia entre os membros da equipe.</p>
+                        </div>
+
+                        <div class="audience-card fade-in-up stagger-delay-5">
+                            <div class="audience-icon">
+                                <i class="fas fa-chart-line"></i>
+                            </div>
+                            <h3>Organizações em Crescimento</h3>
+                            <p>Empresas em fase de expansão que precisam garantir que seus espaços físicos estejam energeticamente alinhados com seus objetivos.</p>
+                        </div>
+                    </div>
+
+                    <a href="#contact" class="btn fade-in-up stagger-delay-5" style="margin-top: 30px;">Agendar uma Avaliação</a>
+                </div>
+
+                <div class="target-image">
+                    <img src="publico-alvo-o-que-e-e-como-definir-o-seu-de-forma-pratica-avio-agencia-digital.png" alt="Público-alvo - Profissionais corporativos">
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Services Section
     <section id="services" class="services">
         <div class="container">
             <h2>Minhas Especialidades</h2>
@@ -1008,35 +1725,99 @@
                 </div>
             </div>
         </div>
-    </section>
+    </section>-->
 
     <!-- How It Works Section -->
     <section id="how-it-works" class="how-it-works">
         <div class="container">
-            <h2>Como funciona meu trabalho</h2>
+            <h2>Como funciona o processo de assessoria</h2>
             <div class="steps">
                 <div class="step">
                     <div class="step-number">1</div>
-                    <h3>Formação em Biologia</h3>
-                    <p>Minha formação em biologia proporciona uma base sólida para entender os processos biológicos e como as terapias holísticas podem influenciar a saúde física e emocional. Isso me permite abordar as questões de saúde de maneira integrada,
-                        considerando tanto os aspectos físicos quanto os energéticos.</p>
+                    <h3>Diagnóstico Energético do Espaço</h3>
+                    <p>Mapeamento radiestésico do ambiente físico (salas, recepção, áreas de trabalho) considerando tanto os aspectos físicos quanto os energéticos.</p>
+                    <p>Identificação de pontos de desequilíbrio, estagnação ou interferência</p>
                 </div>
                 <div class="step">
                     <div class="step-number">2</div>
-                    <h3>Abordagem Terapêutica</h3>
-                    <p>Minha abordagem é centrada no cliente, respeitando suas necessidades e objetivos individuais. Busco criar um ambiente seguro e acolhedor onde os clientes possam se sentir confortáveis para explorar e trabalhar em suas questões.</p>
+                    <h3>Análise da Estrutura Organizacional</h3>
+                    <p>Observação das dinâmicas internas: setores, liderança e comunicação.</p>
+                    <p>Detecção de áreas com bloqueios de fluxo produtivo.</p>
                 </div>
                 <div class="step">
                     <div class="step-number">3</div>
-                    <h3>Benefícios da Terapia</h3>
-                    <p>- Ajudo a restaurar o equilíbrio das energias do corpo, promovendo a saúde e o bem-estar.</p>
-                    <p>- As técnicas utilizadas podem ajudar a reduzir o estresse e a ansiedade.</p>
-                    <p>- A terapia holística pode contribuir para a melhoria da saúde geral, abordando questões físicas, emocionais e espirituais.</p>
+                    <h3>Plano de Harmonização</h3>
+                    <p>- Sugestão de reposicionamento de elementos físicos.</p>
+                    <p>- Readequação de cores, disposição de móveis ou setores.</p>
+                    <p>- Orientações personalizadas para manter a estabilidade energética.</p>
                 </div>
                 <div class="step">
                     <div class="step-number">4</div>
-                    <h3>Consultas e Sessões</h3>
-                    <p>Ofereço consultas personalizadas onde trabalho em estreita colaboração com os clientes para entender suas necessidades e desenvolver um plano de tratamento eficaz. As sessões são adaptadas para atender às necessidades individuais de cada cliente.</p>
+                    <h3>Acompanhamento Periódico</h3>
+                    <p>Reavaliações mensais ou trimestrais para manter o equilíbrio do espaço.</p>
+                    <p>Relatórios de evolução e performance energética.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Service Format Section -->
+    <section id="service-format" class="service-format">
+        <div class="container">
+            <h2 class="fade-in-up">Formas de Atendimento</h2>
+            <div class="format-content">
+                <div class="format-text">
+                    <p class="fade-in-left stagger-delay-1">Ofereço diferentes modalidades de atendimento para atender às necessidades específicas de cada cliente e organização. Cada formato foi cuidadosamente desenvolvido para proporcionar os melhores resultados na harmonização energética do seu espaço corporativo.</p>
+
+                    <div class="format-grid">
+                        <div class="format-card fade-in-up stagger-delay-2">
+                            <div class="format-icon">
+                                <i class="fas fa-laptop-house"></i>
+                            </div>
+                            <h3>Avaliação Presencial ou Online</h3>
+                            <p>Realizo análises energéticas detalhadas tanto presencialmente quanto à distância, utilizando plantas e layouts do espaço para uma avaliação precisa.</p>
+                            <ul class="format-features">
+                                <li>Análise presencial no local</li>
+                                <li>Consultoria online com plantas do espaço</li>
+                                <li>Identificação de pontos de desequilíbrio</li>
+                                <li>Relatório inicial de diagnóstico</li>
+                            </ul>
+                        </div>
+
+                        <div class="format-card fade-in-up stagger-delay-3">
+                            <div class="format-icon">
+                                <i class="fas fa-calendar-alt"></i>
+                            </div>
+                            <h3>Consultoria Pontual ou Acompanhamento Mensal</h3>
+                            <p>Ofereço tanto intervenções pontuais para questões específicas quanto acompanhamento contínuo para manutenção do equilíbrio energético.</p>
+                            <ul class="format-features">
+                                <li>Consultoria única para problemas específicos</li>
+                                <li>Acompanhamento mensal para manutenção</li>
+                                <li>Reavaliações periódicas</li>
+                                <li>Ajustes conforme evolução do espaço</li>
+                            </ul>
+                        </div>
+
+                        <div class="format-card fade-in-up stagger-delay-4">
+                            <div class="format-icon">
+                                <i class="fas fa-file-alt"></i>
+                            </div>
+                            <h3>Relatórios Técnicos Personalizados</h3>
+                            <p>Elaboro relatórios detalhados com análises, recomendações e plano de ação específico para cada ambiente corporativo.</p>
+                            <ul class="format-features">
+                                <li>Diagnóstico energético completo</li>
+                                <li>Recomendações personalizadas</li>
+                                <li>Plano de ação detalhado</li>
+                                <li>Acompanhamento dos resultados</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!--<a href="#contact" class="btn fade-in-up stagger-delay-5" style="margin-top: 30px; display: inline-block;">Escolher Formato Ideal</a>-->
+                </div>
+
+                <div class="format-image">
+                    <img src="Dicas-atendimento-ao-cliente1.png" alt="Formas de Atendimento - Consultoria empresarial">
                 </div>
             </div>
         </div>
@@ -1192,15 +1973,15 @@
         <div class="container">
             <div class="footer-content">
                 <div class="footer-column">
-                    <h3>Cátia Alves - Terapeuta Holística</h3>
-                    <p>Oferecendo serviços de terapia holística para ajudar você a alcançar equilíbrio e harmonia na mente, corpo e espírito.</p>
+                    <h3>Radiestesia Empresarial</h3>
+                    <p>Cátia Alves Bióloga, terapeuta integrativa com ênfase em Radiestesia empresarial</p>
                 </div>
                 <div class="footer-column">
                     <h3>Links Rápidos</h3>
                     <ul class="footer-links">
                         <li><a href="#home">Início</a></li>
                         <li><a href="#about">Sobre</a></li>
-                        <li><a href="#services">Serviços</a></li>
+                        <!--<li><a href="#services">Serviços</a></li>-->
                         <li><a href="#how-it-works">Como Funciona</a></li>
                         <li><a href="#contact">Contato</a></li>
                     </ul>
@@ -1208,10 +1989,10 @@
                 <div class="footer-column">
                     <h3>Serviços</h3>
                     <ul class="footer-links">
-                        <li><a href="#services">Cura Energética</a></li>
-                        <li><a href="#services">Radiestesia</a></li>
-                        <li><a href="#services">Cromoterapia</a></li>
-                        <li><a href="#services">Cristaloterapia</a></li>
+                        <li><a href="#services">Diagnóstico Energético do Espaço</a></li>
+                        <li><a href="#services">Acompanhamento Periódico</a></li>
+                        <li><a href="#services">Análise da Estrutura Organizacional</a></li>
+                        <li><a href="#services">Plano de Harmonização</a></li>
                         <li><a href="#services">Radiestesia Empresarial</a></li>
                     </ul>
                 </div>
@@ -1227,170 +2008,192 @@
                 </div>
             </div>
             <div class="copyright">
-                <p>&copy; 2025 Cátia Alves Terapia Holística. Todos os direitos reservados.</p>
+                <p>&copy; 2025 Cátia Alves Bióloga Terapeuta Integrativa com ênfase em Radiestesia. Todos os direitos reservados.</p>
             </div>
         </div>
     </footer>
 
+    <!-- Consolidated JavaScript -->
     <script>
-        // Navigation scroll effect
-        window.addEventListener('scroll', function() {
-            const header = document.querySelector('header');
-            if (window.scrollY > 50) {
-                header.classList.add('scrolled');
-            } else {
-                header.classList.remove('scrolled');
-            }
-        });
-
-        // Mobile menu toggle
-        const menuToggle = document.querySelector('.menu-toggle');
-        const navLinks = document.querySelector('.nav-links');
-
-        menuToggle.addEventListener('click', function() {
-            navLinks.classList.toggle('active');
-        });
-
-        // Close mobile menu when clicking on a link
-        const navItems = document.querySelectorAll('.nav-links a');
-        navItems.forEach(item => {
-            item.addEventListener('click', function() {
-                navLinks.classList.remove('active');
-            });
-        });
-
-        // Scroll animations
-        const observerOptions = {
-            threshold: 0.1,
-            rootMargin: '0px 0px -50px 0px'
-        };
-
-        const observer = new IntersectionObserver(function(entries) {
-            entries.forEach(entry => {
-                if (entry.isIntersecting) {
-                    entry.target.classList.add('animate');
+        // Wait for DOM to be fully loaded
+        document.addEventListener('DOMContentLoaded', function() {
+            // Navigation scroll effect
+            window.addEventListener('scroll', function() {
+                const header = document.querySelector('header');
+                if (window.scrollY > 50) {
+                    header.classList.add('scrolled');
+                } else {
+                    header.classList.remove('scrolled');
                 }
             });
-        }, observerOptions);
 
-        // Elements to animate on scroll
-        const animatedElements = document.querySelectorAll('.about-img, .about-text, .service-card, .step');
-        animatedElements.forEach(el => {
-            observer.observe(el);
-        });
+            // Mobile menu toggle
+            const menuToggle = document.querySelector('.menu-toggle');
+            const navLinks = document.querySelector('.nav-links');
 
-        // Testimonials carousel
-        const carousel = document.querySelector('.carousel');
-        const testimonials = document.querySelectorAll('.testimonial');
-        const prevBtn = document.querySelector('.prev');
-        const nextBtn = document.querySelector('.next');
-        let currentIndex = 0;
+            if (menuToggle) {
+                menuToggle.addEventListener('click', function() {
+                    navLinks.classList.toggle('active');
+                });
+            }
 
-        function updateCarousel() {
-            carousel.style.transform = `translateX(-${currentIndex * 100}%)`;
-        }
+            // Close mobile menu when clicking on a link
+            const navItems = document.querySelectorAll('.nav-links a');
+            navItems.forEach(item => {
+                item.addEventListener('click', function() {
+                    navLinks.classList.remove('active');
+                });
+            });
 
-        nextBtn.addEventListener('click', function() {
-            currentIndex = (currentIndex + 1) % testimonials.length;
-            updateCarousel();
-        });
+            // Testimonials carousel
+            const carousel = document.querySelector('.carousel');
+            const testimonials = document.querySelectorAll('.testimonial');
+            const prevBtn = document.querySelector('.prev');
+            const nextBtn = document.querySelector('.next');
+            let currentIndex = 0;
 
-        prevBtn.addEventListener('click', function() {
-            currentIndex = (currentIndex - 1 + testimonials.length) % testimonials.length;
-            updateCarousel();
-        });
-
-        // Auto-advance carousel
-        setInterval(function() {
-            currentIndex = (currentIndex + 1) % testimonials.length;
-            updateCarousel();
-        }, 5000);
-
-        // Form submission
-        const contactForm = document.querySelector('.contact-form form');
-        contactForm.addEventListener('submit', function(e) {
-            e.preventDefault();
-            alert('Obrigado pela sua mensagem! Entraremos em contato em breve.');
-            contactForm.reset();
-        });
-
-        // AI Search Functionality
-        const aiSearchForm = document.getElementById('ai-search-form');
-        const aiQuestionInput = document.getElementById('ai-question');
-        const searchBtn = document.getElementById('search-btn');
-        const loadingElement = document.getElementById('loading');
-        const aiResponseElement = document.getElementById('ai-response');
-        const responseContent = document.getElementById('response-content');
-        const suggestionChips = document.querySelectorAll('.suggestion-chip');
-
-        // Knowledge base for holistic therapy
-        const knowledgeBase = {
-            "o que é terapia holística": "A terapia holística é uma abordagem de cura que considera a pessoa como um todo - corpo, mente, emoções e espírito - em vez de focar apenas nos sintomas. Ela busca identificar e tratar as causas profundas dos desequilíbrios, promovendo o bem-estar integral através de técnicas naturais e complementares como reiki, radiestesia, cromoterapia e cristaloterapia.",
-
-            "quais os benefícios da radiestesia": "A radiestesia oferece diversos benefícios, incluindo: identificação de bloqueios energéticos, harmonização de ambientes, equilíbrio dos chakras, melhoria na qualidade do sono, redução do estresse e ansiedade, aumento da vitalidade, e promoção do bem-estar geral. É especialmente eficaz para detectar desequilíbrios sutis antes que se manifestem fisicamente.",
-
-            "como funciona a cromoterapia": "A cromoterapia utiliza as cores e suas vibrações para restaurar o equilíbrio energético. Cada cor possui uma frequência específica que influencia diferentes aspectos do nosso ser. Por exemplo, o azul acalma, o vermelho estimula, o amarelo ativa a mente. A terapia pode ser aplicada através de luzes coloridas, visualização, roupas ou ambientes, ajudando a tratar desequilíbrios físicos e emocionais.",
-
-            "para quem é indicada a cristaloterapia": "A cristaloterapia é indicada para qualquer pessoa que busca equilíbrio e bem-estar. É especialmente benéfica para quem sofre de estresse, ansiedade, insônia, dores crônicas, ou busca desenvolvimento espiritual. Os cristais atuam como amplificadores e condutores de energia, ajudando a reequilibrar os campos energéticos e promovendo cura em todos os níveis.",
-
-            "quais são as técnicas de cura energética": "As principais técnicas de cura energética incluem: Reiki (canalização de energia universal), imposição de mãos, cura prânica, terapia floral, EFT (técnica de libertação emocional), barras de access, e leitura de aura. Cada técnica trabalha com diferentes aspectos do campo energético para promover equilíbrio e bem-estar.",
-
-            "como a terapia holística ajuda no estresse": "A terapia holística aborda o estresse em múltiplos níveis: fisicamente através de técnicas de relaxamento, emocionalmente liberando traumas e bloqueios, mentalmente com práticas de mindfulness, e energeticamente reequilibrando os chakras. Esta abordagem integral é mais eficaz que métodos convencionais pois trata as causas profundas do estresse, não apenas os sintomas.",
-
-            "qual a diferença entre terapia holística e medicina convencional": "Enquanto a medicina convencional geralmente foca no tratamento de sintomas específicos e doenças, a terapia holística busca tratar a pessoa como um todo, identificando e abordando as causas profundas dos desequilíbrios. A medicina holística complementa rather than replaces a medicina convencional, oferecendo uma abordagem mais preventiva e integrativa para a saúde."
-        };
-
-        // Function to get AI response
-        function getAIResponse(question) {
-            // Convert to lowercase for easier matching
-            const lowerQuestion = question.toLowerCase();
-
-            // Check if we have a direct match
-            for (const key in knowledgeBase) {
-                if (lowerQuestion.includes(key)) {
-                    return knowledgeBase[key];
+            function updateCarousel() {
+                if (carousel) {
+                    carousel.style.transform = `translateX(-${currentIndex * 100}%)`;
                 }
             }
 
-            // If no direct match, provide a general response
-            return "A terapia holística é uma abordagem integrativa que considera o ser humano em sua totalidade - corpo, mente, emoções e espírito. Diferentes técnicas como radiestesia, cromoterapia, cristaloterapia e cura energética trabalham para restaurar o equilíbrio natural e promover bem-estar. Para uma resposta mais específica sobre sua pergunta, recomendo uma consulta personalizada onde podemos explorar suas necessidades individuais.";
-        }
+            if (nextBtn) {
+                nextBtn.addEventListener('click', function() {
+                    currentIndex = (currentIndex + 1) % testimonials.length;
+                    updateCarousel();
+                });
+            }
 
-        // Handle form submission
-        aiSearchForm.addEventListener('submit', function(e) {
-            e.preventDefault();
+            if (prevBtn) {
+                prevBtn.addEventListener('click', function() {
+                    currentIndex = (currentIndex - 1 + testimonials.length) % testimonials.length;
+                    updateCarousel();
+                });
+            }
 
-            const question = aiQuestionInput.value.trim();
-            if (!question) return;
+            // Auto-advance carousel
+            if (testimonials.length > 0) {
+                setInterval(function() {
+                    currentIndex = (currentIndex + 1) % testimonials.length;
+                    updateCarousel();
+                }, 5000);
+            }
 
-            // Show loading state
-            searchBtn.disabled = true;
-            loadingElement.classList.add('show');
-            aiResponseElement.classList.remove('show');
+            // Form submission
+            const contactForm = document.querySelector('.contact-form form');
+            if (contactForm) {
+                contactForm.addEventListener('submit', function(e) {
+                    e.preventDefault();
+                    alert('Obrigado pela sua mensagem! Entraremos em contato em breve.');
+                    contactForm.reset();
+                });
+            }
 
-            // Simulate API call delay
-            setTimeout(() => {
-                const response = getAIResponse(question);
+            // AI Search Functionality
+            const aiSearchForm = document.getElementById('ai-search-form');
+            const aiQuestionInput = document.getElementById('ai-question');
+            const searchBtn = document.getElementById('search-btn');
+            const loadingElement = document.getElementById('loading');
+            const aiResponseElement = document.getElementById('ai-response');
+            const responseContent = document.getElementById('response-content');
+            const suggestionChips = document.querySelectorAll('.suggestion-chip');
 
-                // Display response
-                responseContent.innerHTML = `<p>${response}</p>`;
-                loadingElement.classList.remove('show');
-                aiResponseElement.classList.add('show');
-                searchBtn.disabled = false;
+            // Knowledge base for holistic therapy
+            const knowledgeBase = {
+                "o que é terapia holística": "A terapia holística é uma abordagem de cura que considera a pessoa como um todo - corpo, mente, emoções e espírito - em vez de focar apenas nos sintomas. Ela busca identificar e tratar as causas profundas dos desequilíbrios, promovendo o bem-estar integral através de técnicas naturais e complementares como reiki, radiestesia, cromoterapia e cristaloterapia.",
 
-                // Scroll to response
-                aiResponseElement.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
-            }, 1500);
-        });
+                "quais os benefícios da radiestesia": "A radiestesia oferece diversos benefícios, incluindo: identificação de bloqueios energéticos, harmonização de ambientes, equilíbrio dos chakras, melhoria na qualidade do sono, redução do estresse e ansiedade, aumento da vitalidade, e promoção do bem-estar geral. É especialmente eficaz para detectar desequilíbrios sutis antes que se manifestem fisicamente.",
 
-        // Handle suggestion chips
-        suggestionChips.forEach(chip => {
-            chip.addEventListener('click', function() {
-                const question = this.getAttribute('data-question');
-                aiQuestionInput.value = question;
+                "como funciona a cromoterapia": "A cromoterapia utiliza as cores e suas vibrações para restaurar o equilíbrio energético. Cada cor possui uma frequência específica que influencia diferentes aspectos do nosso ser. Por exemplo, o azul acalma, o vermelho estimula, o amarelo ativa a mente. A terapia pode ser aplicada através de luzes coloridas, visualização, roupas ou ambientes, ajudando a tratar desequilíbrios físicos e emocionais.",
 
-                // Trigger form submission
-                aiSearchForm.dispatchEvent(new Event('submit'));
+                "para quem é indicada a cristaloterapia": "A cristaloterapia é indicada para qualquer pessoa que busca equilíbrio e bem-estar. É especialmente benéfica para quem sofre de estresse, ansiedade, insônia, dores crônicas, ou busca desenvolvimento espiritual. Os cristais atuam como amplificadores e condutores de energia, ajudando a reequilibrar os campos energéticos e promovendo cura em todos os níveis.",
+
+                "quais são as técnicas de cura energética": "As principais técnicas de cura energética incluem: Reiki (canalização de energia universal), imposição de mãos, cura prânica, terapia floral, EFT (técnica de libertação emocional), barras de access, e leitura de aura. Cada técnica trabalha com diferentes aspectos do campo energético para promover equilíbrio e bem-estar.",
+
+                "como a terapia holística ajuda no estresse": "A terapia holística aborda o estresse em múltiplos níveis: fisicamente através de técnicas de relaxamento, emocionalmente liberando traumas e bloqueios, mentalmente com práticas de mindfulness, e energeticamente reequilibrando os chakras. Esta abordagem integral é mais eficaz que métodos convencionais pois trata as causas profundas do estresse, não apenas os sintomas.",
+
+                "qual a diferença entre terapia holística e medicina convencional": "Enquanto a medicina convencional geralmente foca no tratamento de sintomas específicos e doenças, a terapia holística busca tratar a pessoa como um todo, identificando e abordando as causas profundas dos desequilíbrios. A medicina holística complementa rather than replaces a medicina convencional, oferecendo uma abordagem mais preventiva e integrativa para a saúde."
+            };
+
+            // Function to get AI response
+            function getAIResponse(question) {
+                // Convert to lowercase for easier matching
+                const lowerQuestion = question.toLowerCase();
+
+                // Check if we have a direct match
+                for (const key in knowledgeBase) {
+                    if (lowerQuestion.includes(key)) {
+                        return knowledgeBase[key];
+                    }
+                }
+
+                // If no direct match, provide a general response
+                return "A terapia holística é uma abordagem integrativa que considera o ser humano em sua totalidade - corpo, mente, emoções e espírito. Diferentes técnicas como radiestesia, cromoterapia, cristaloterapia e cura energética trabalham para restaurar o equilíbrio natural e promover bem-estar. Para uma resposta mais específica sobre sua pergunta, recomendo uma consulta personalizada onde podemos explorar suas necessidades individuais.";
+            }
+
+            // Handle form submission
+            if (aiSearchForm) {
+                aiSearchForm.addEventListener('submit', function(e) {
+                    e.preventDefault();
+
+                    const question = aiQuestionInput.value.trim();
+                    if (!question) return;
+
+                    // Show loading state
+                    searchBtn.disabled = true;
+                    loadingElement.classList.add('show');
+                    aiResponseElement.classList.remove('show');
+
+                    // Simulate API call delay
+                    setTimeout(() => {
+                        const response = getAIResponse(question);
+
+                        // Display response
+                        responseContent.innerHTML = `<p>${response}</p>`;
+                        loadingElement.classList.remove('show');
+                        aiResponseElement.classList.add('show');
+                        searchBtn.disabled = false;
+
+                        // Scroll to response
+                        aiResponseElement.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+                    }, 1500);
+                });
+            }
+
+            // Handle suggestion chips
+            suggestionChips.forEach(chip => {
+                chip.addEventListener('click', function() {
+                    const question = this.getAttribute('data-question');
+                    aiQuestionInput.value = question;
+
+                    // Trigger form submission
+                    aiSearchForm.dispatchEvent(new Event('submit'));
+                });
+            });
+
+            // Animation Observer
+            const observerOptions = {
+                threshold: 0.1,
+                rootMargin: '0px 0px -50px 0px'
+            };
+
+            const observer = new IntersectionObserver(function(entries) {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('animate');
+                    }
+                });
+            }, observerOptions);
+
+            // Observe all animated elements
+            const animatedElements = document.querySelectorAll(
+                '.about-img, .about-text, .service-card, .step, ' +
+                '.fade-in-left, .fade-in-right, .fade-in-up, .radiestesia-image, .target-image, .audience-card, .fade-in-left, .fade-in-right, .fade-in-up, .format-image, .format-card'
+            );
+
+            animatedElements.forEach(el => {
+                observer.observe(el);
             });
         });
     </script>
